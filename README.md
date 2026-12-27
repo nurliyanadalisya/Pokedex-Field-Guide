@@ -22,4 +22,4 @@ npm install
 npm run dev
 
 ## Live URL 
-- Production: pokedex-field-guide-henna.vercel.app
+- Production: https://yana-pokedex-field-guide.vercel.app/
